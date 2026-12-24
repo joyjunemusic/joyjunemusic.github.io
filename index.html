@@ -60,7 +60,7 @@
         "https://open.spotify.com/album/4jmXAlKe6X1znCCMier4lh",
         "https://music.apple.com/us/album/6844324043",
         "https://www.melon.com/album/detail.htm?albumId=15658505",
-        "https://www.music-flo.com/detail/artist/415299689",
+        "https://www.music-flo.com/detail/artist/415299689/track",
         "https://indistreet.com/artists/joyjune",
         "https://www.instagram.com/joyjunemusic/",
         "https://www.youtube.com/@joyjunemusic",
@@ -81,13 +81,13 @@
       "albumReleaseType": "https://schema.org/AlbumRelease",
       "url": "https://indistreet.com/albums/joyjune-%EC%8B%9C%EC%A0%88%EC%9D%84-%EC%A7%80%EB%82%98-ynq24vtyiwiivo7nu93y5uck",
       "track": [
-        { "@type": "MusicRecording", "position": 1, "name": "시절을 지나", "alternateName": "Through Our Seasons", "url": "https://www.music-flo.com/detail/track/622264565", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
-        { "@type": "MusicRecording", "position": 2, "name": "그냥", "alternateName": "Untitled", "url": "https://www.music-flo.com/detail/track/622264569", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
-        { "@type": "MusicRecording", "position": 3, "name": "그런 네가 정말 내게 이럴 수 있어?", "alternateName": "Thought You Wouldn't", "url": "https://www.music-flo.com/detail/track/622264572", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
-        { "@type": "MusicRecording", "position": 4, "name": "You Won't Let Me", "url": "https://www.music-flo.com/detail/track/622264575", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
-        { "@type": "MusicRecording", "position": 5, "name": "우린 서로의 계절을 몰라", "alternateName": "Your Seasons, Mine", "url": "https://www.music-flo.com/detail/track/622264578", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
-        { "@type": "MusicRecording", "position": 6, "name": "이름 없이 빛나던 날들아", "alternateName": "Nameless Days of Light", "url": "https://www.music-flo.com/detail/track/622264579", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
-        { "@type": "MusicRecording", "position": 7, "name": "한강엔 바람이 불어요", "alternateName": "Breeze on the Han River", "url": "https://www.music-flo.com/detail/track/622264580", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } }
+        { "@type": "MusicRecording", "position": 1, "name": "시절을 지나", "alternateName": "Through Our Seasons", "url": "https://www.music-flo.com/detail/track/622264565/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
+        { "@type": "MusicRecording", "position": 2, "name": "그냥", "alternateName": "Untitled", "url": "https://www.music-flo.com/detail/track/622264569/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
+        { "@type": "MusicRecording", "position": 3, "name": "그런 네가 정말 내게 이럴 수 있어?", "alternateName": "Thought You Wouldn't", "url": "https://www.music-flo.com/detail/track/622264572/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
+        { "@type": "MusicRecording", "position": 4, "name": "You Won't Let Me", "url": "https://www.music-flo.com/detail/track/622264575/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
+        { "@type": "MusicRecording", "position": 5, "name": "우린 서로의 계절을 몰라", "alternateName": "Your Seasons, Mine", "url": "https://www.music-flo.com/detail/track/622264578/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
+        { "@type": "MusicRecording", "position": 6, "name": "이름 없이 빛나던 날들아", "alternateName": "Nameless Days of Light", "url": "https://www.music-flo.com/detail/track/622264579/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } },
+        { "@type": "MusicRecording", "position": 7, "name": "한강엔 바람이 불어요", "alternateName": "Breeze on the Han River", "url": "https://www.music-flo.com/detail/track/622264580/details", "byArtist": { "@id": "https://joyjunemusic.github.io/#artist" } }
       ]
     },
     {
@@ -402,6 +402,41 @@ section:last-of-type { border-bottom: 0; }
   color: var(--muted);
 }
 
+.mile-badge {
+  display: inline-block;
+  margin-right: 8px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.mile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 9px;
+}
+.mile-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  font-size: 12px;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mile-link:hover { color: var(--ink); border-color: rgba(243,240,234,0.45); }
+
 /* Fact list (credits & contact) */
 .facts {
   display: grid;
@@ -497,7 +532,7 @@ footer {
           <a class="link-chip" href="https://music.apple.com/us/album/6844324043">Apple Music</a>
           <a class="link-chip" href="https://music.youtube.com/playlist?list=OLAK5uy_kwkCcecZQJUBjKIXF5egCccb8sv_QDEas">YouTube Music</a>
           <a class="link-chip" href="https://www.melon.com/album/detail.htm?albumId=15658505">Melon</a>
-          <a class="link-chip" href="https://www.music-flo.com/detail/artist/415299689">FLO</a>
+          <a class="link-chip" href="https://www.music-flo.com/detail/artist/415299689/track">FLO</a>
           <a class="link-chip" href="https://indistreet.com/artists/joyjune">Indistreet</a>
         </div>
       </div>
@@ -531,7 +566,7 @@ footer {
               <span class="ko">인디스트릿 앨범 페이지</span>
               <span class="en">Indistreet Album Page</span>
             </a>
-            <a class="link-chip" href="https://www.music-flo.com/detail/album/468968334">FLO</a>
+            <a class="link-chip" href="https://www.music-flo.com/detail/album/468968334/albumtrack">FLO</a>
           </div>
         </div>
       </div>
@@ -546,7 +581,7 @@ footer {
             </div>
             <div class="track-alt"><span class="ko">Through Our Seasons</span><span class="en">시절을 지나</span></div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264565">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264565/details">FLO ↗</a>
         </div>
         <div class="track">
           <div class="track-num">02</div>
@@ -554,7 +589,7 @@ footer {
             <div class="track-main"><span class="ko">그냥</span><span class="en">Untitled</span></div>
             <div class="track-alt"><span class="ko">Untitled</span><span class="en">그냥</span></div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264569">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264569/details">FLO ↗</a>
         </div>
         <div class="track">
           <div class="track-num">03</div>
@@ -562,7 +597,7 @@ footer {
             <div class="track-main"><span class="ko">그런 네가 정말 내게 이럴 수 있어?</span><span class="en">Thought You Wouldn't</span></div>
             <div class="track-alt"><span class="ko">Thought You Wouldn't</span><span class="en">그런 네가 정말 내게 이럴 수 있어?</span></div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264572">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264572/details">FLO ↗</a>
         </div>
         <div class="track">
           <div class="track-num">04</div>
@@ -570,7 +605,7 @@ footer {
             <div class="track-main">You Won't Let Me</div>
             <div class="track-alt">Official English Title</div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264575">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264575/details">FLO ↗</a>
         </div>
         <div class="track">
           <div class="track-num">05</div>
@@ -578,7 +613,7 @@ footer {
             <div class="track-main"><span class="ko">우린 서로의 계절을 몰라</span><span class="en">Your Seasons, Mine</span></div>
             <div class="track-alt"><span class="ko">Your Seasons, Mine</span><span class="en">우린 서로의 계절을 몰라</span></div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264578">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264578/details">FLO ↗</a>
         </div>
         <div class="track">
           <div class="track-num">06</div>
@@ -586,7 +621,7 @@ footer {
             <div class="track-main"><span class="ko">이름 없이 빛나던 날들아</span><span class="en">Nameless Days of Light</span></div>
             <div class="track-alt"><span class="ko">Nameless Days of Light</span><span class="en">이름 없이 빛나던 날들아</span></div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264579">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264579/details">FLO ↗</a>
         </div>
         <div class="track">
           <div class="track-num">07</div>
@@ -594,7 +629,7 @@ footer {
             <div class="track-main"><span class="ko">한강엔 바람이 불어요</span><span class="en">Breeze on the Han River</span></div>
             <div class="track-alt"><span class="ko">Breeze on the Han River</span><span class="en">한강엔 바람이 불어요</span></div>
           </div>
-          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264580">FLO ↗</a>
+          <a class="track-listen" href="https://www.music-flo.com/detail/track/622264580/details">FLO ↗</a>
         </div>
       </div>
     </section>
@@ -606,6 +641,24 @@ footer {
         <span class="en">Radio &amp; Press Milestones</span>
       </h2>
       <div class="timeline">
+        <div class="mile">
+          <div class="mile-date">2026.12.24</div>
+          <div>
+            <div class="mile-name">
+              <span class="mile-badge">Spotify Playlist</span>
+              <span class="ko">SoundNex | #J-POP &amp; #K-POP 플레이리스트 수록 (#1 진입)</span>
+              <span class="en">Added to SoundNex | #J-POP &amp; #K-POP Spotify Playlist (#1 Rotation Entry)</span>
+            </div>
+            <div class="mile-detail">
+              <span class="ko">정규앨범 타이틀곡 「시절을 지나」가 SoundNex 신규 로테이션 플레이리스트 1번 트랙으로 배치되어 아티스트·곡 페이지가 등록되었습니다.</span>
+              <span class="en">Title track “시절을 지나 (Through Our Seasons)” entered #1 on the SoundNex rotation playlist alongside dedicated artist and track pages.</span>
+            </div>
+            <div class="mile-links">
+              <a class="mile-link" href="https://open.spotify.com/playlist/5GDfBEUr10ueyL7nPwzq6Z">Spotify Playlist ↗</a>
+              <a class="mile-link" href="https://web1.cc/soundnex/artist_detail.php?artist=7BISRL8QMzO3ItykQsLHcb">SoundNex Artist Page ↗</a>
+            </div>
+          </div>
+        </div>
         <div class="mile">
           <div class="mile-date">2026.12.22</div>
           <div>
