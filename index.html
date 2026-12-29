@@ -146,6 +146,12 @@ body {
   padding: 0 22px;
 }
 
+/* Artist wordmark — Special Elite typewriter signature wherever the bare name appears */
+.wordmark {
+  font-family: "Special Elite", "Courier New", monospace;
+  font-weight: 400;
+}
+
 /* Top bar */
 header.top {
   display: flex;
@@ -155,7 +161,6 @@ header.top {
   border-bottom: 1px solid var(--line);
 }
 .brand {
-  font-family: "Special Elite", "Courier New", monospace;
   font-size: 24px;
   font-weight: 400;
   letter-spacing: 0.01em;
@@ -214,7 +219,6 @@ header.top {
   display: block;
 }
 .hero-copy h1 {
-  font-family: "Special Elite", "Courier New", monospace;
   font-size: clamp(44px, 10vw, 64px);
   font-weight: 400;
   line-height: 1.04;
@@ -464,8 +468,6 @@ section:last-of-type { border-bottom: 0; }
   text-decoration-color: var(--line-strong);
 }
 .fact-val.signed {
-  font-family: "Special Elite", "Courier New", monospace;
-  font-weight: 400;
   font-size: 26px;
   line-height: 1.25;
   letter-spacing: 0.02em;
@@ -515,7 +517,7 @@ footer {
 <body data-lang="ko">
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="#top">joyjune</a>
+    <a class="brand" href="#top"><span class="wordmark">joyjune</span></a>
     <div class="lang-toggle" role="tablist" aria-label="Language">
       <button type="button" class="lang-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
       <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
@@ -529,14 +531,14 @@ footer {
         <img src="artist.jpg" alt="joyjune artist portrait">
       </div>
       <div class="hero-copy">
-        <h1>joyjune</h1>
+        <h1><span class="wordmark">joyjune</span></h1>
         <p class="role">
           <span class="ko">독립 아티스트 · 작사가 &amp; 프로듀서 · 대한민국 서울</span>
           <span class="en">Independent Artist · Lyricist &amp; Producer · Seoul, South Korea</span>
         </p>
         <p class="bio">
-          <span class="ko">80~90년대 한국 인디 감성으로 스쳐 지나간 시절과 그 안에 남은 마음을 담담하게 노래합니다. 모든 가사와 전체 디렉팅·리마스터링은 joyjune이 직접 맡으며, 작곡·편곡·보컬은 Suno AI로 제작해 투명하게 공개합니다.</span>
-          <span class="en">A Korean indie project capturing warm 1980s–90s sensibility — the seasons that pass and the feelings that linger. Every lyric, creative direction, and remaster is crafted by joyjune; composition, arrangement, and vocals are generated with Suno AI and openly disclosed on all releases.</span>
+          <span class="ko">80~90년대 한국 인디 감성으로 스쳐 지나간 시절과 그 안에 남은 마음을 담담하게 노래합니다. 모든 가사와 전체 디렉팅·리마스터링은 <span class="wordmark">joyjune</span>이 직접 맡으며, 작곡·편곡·보컬은 Suno AI로 제작해 투명하게 공개합니다.</span>
+          <span class="en">A Korean indie project capturing warm 1980s–90s sensibility — the seasons that pass and the feelings that linger. Every lyric, creative direction, and remaster is crafted by <span class="wordmark">joyjune</span>; composition, arrangement, and vocals are generated with Suno AI and openly disclosed on all releases.</span>
         </p>
         <div class="links-row">
           <a class="link-chip primary" href="https://open.spotify.com/album/4jmXAlKe6X1znCCMier4lh">Spotify</a>
@@ -745,7 +747,7 @@ footer {
             <span class="ko">작사 · 디렉팅 · 프로듀싱 · 리마스터링</span>
             <span class="en">Lyrics, Direction, Production &amp; Remastering</span>
           </div>
-          <div class="fact-val signed">joyjune</div>
+          <div class="fact-val signed"><span class="wordmark">joyjune</span></div>
         </div>
         <div class="fact">
           <div class="fact-label">
@@ -777,7 +779,7 @@ footer {
   </main>
 
   <footer>
-    <span>© 2026 joyjune</span>
+    <span>© 2026 <span class="wordmark">joyjune</span></span>
     <span class="ko">독립 아티스트 공식 프로필 · EPK</span>
     <span class="en">Official Artist Profile · EPK</span>
   </footer>
